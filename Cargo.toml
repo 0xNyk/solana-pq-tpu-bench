@@ -1,0 +1,29 @@
+[package]
+name = "solana-pq-tpu-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Empirical 4-suite benchmark of Solana TPU QUIC ingress, SigVerify early reject, mixed PQ pipeline, and Firedancer ring footprint under 8 KiB vs 12 KiB PQ transactions"
+
+[dependencies]
+bytes = "1.11"
+ed25519-dalek = { version = "2.2.0", features = ["rand_core"] }
+fips204 = "0.4.6"
+pqcrypto-falcon = "0.4.1"
+pqcrypto-traits = "0.3.5"
+quinn = "0.11.12"
+rand = "0.8.5"
+rayon = "1.12.0"
+rcgen = "0.13"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+fips205 = "0.4.1"
+smallvec = "1.15.1"
+time = "=0.3.37"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "net"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

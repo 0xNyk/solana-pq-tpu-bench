@@ -1,0 +1,45 @@
+suite,label,metric_1_name,metric_1_val,metric_2_name,metric_2_val,metric_3_name,metric_3_val,metric_4_name,metric_4_val
+suite_a_quic,4KiB_cap_ed25519_250B_8conn,tx_per_sec,577853.48,throughput_mb_s,144.46,avg_chunks,1.20,coalesced_pct,0.00
+suite_a_quic,4KiB_cap_mldsa1sig_2723B_8conn,tx_per_sec,47626.59,throughput_mb_s,129.69,avg_chunks,3.23,coalesced_pct,0.00
+suite_a_quic,8KiB_cap_mldsa2sig_7620B_8conn_cap8,tx_per_sec,32977.10,throughput_mb_s,251.29,avg_chunks,7.65,coalesced_pct,8.17
+suite_a_quic,8KiB_cap_mldsa2sig_7620B_8conn_cap12,tx_per_sec,35512.17,throughput_mb_s,270.60,avg_chunks,7.55,coalesced_pct,0.00
+suite_a_quic,12KiB_cap_slhdsa_8280B_8conn_cap8,tx_per_sec,105391.33,throughput_mb_s,872.64,avg_chunks,8.10,coalesced_pct,8.08
+suite_a_quic,12KiB_cap_slhdsa_8280B_8conn_cap12,tx_per_sec,33406.40,throughput_mb_s,276.60,avg_chunks,8.21,coalesced_pct,0.00
+suite_a_quic,12KiB_cap_mldsa3sig_11500B_8conn_cap8,tx_per_sec,27407.76,throughput_mb_s,315.19,avg_chunks,10.89,coalesced_pct,100.00
+suite_a_quic,12KiB_cap_mldsa3sig_11500B_8conn_cap12,tx_per_sec,75285.85,throughput_mb_s,865.79,avg_chunks,10.92,coalesced_pct,8.96
+suite_a_quic,12KiB_cap_mldsa3sig_11500B_8conn_cap16,tx_per_sec,86190.32,throughput_mb_s,991.19,avg_chunks,10.91,coalesced_pct,0.00
+suite_a_quic,12KiB_cap_mldsa3sig_11500B_1conn_cap8,tx_per_sec,38373.98,throughput_mb_s,441.30,avg_chunks,10.84,coalesced_pct,100.00
+suite_a_quic,12KiB_cap_mldsa3sig_11500B_32conn_cap8,tx_per_sec,17287.69,throughput_mb_s,198.81,avg_chunks,10.83,coalesced_pct,100.00
+suite_a_dos,dos_9x1B_4KiB_cap8,payload_bytes,90000,retained_bytes,40960000,peak_heap_bytes,35296526,amplification_x,455.11
+suite_a_dos,dos_9x1B_8KiB_cap8,payload_bytes,90000,retained_bytes,81920000,peak_heap_bytes,82480000,amplification_x,910.22
+suite_a_dos,dos_9x1B_12KiB_cap8,payload_bytes,90000,retained_bytes,122880000,peak_heap_bytes,123440000,amplification_x,1365.33
+suite_a_dos,dos_9x1B_12KiB_cap12,payload_bytes,90000,retained_bytes,90000,peak_heap_bytes,410000,amplification_x,1.00
+suite_a_dos,dos_9x1B_12KiB_cap16,payload_bytes,90000,retained_bytes,90000,peak_heap_bytes,410000,amplification_x,1.00
+suite_a_dos,dos_17x1B_12KiB_cap16,payload_bytes,170000,retained_bytes,122880000,peak_heap_bytes,123440000,amplification_x,722.82
+suite_b_sigverify,oversized_legacy_2k_flood_1t,parse_first_p50_ns,288.60,version_first_p50_ns,4.79,version_first_mpps,204.70,speedup_x,59.29
+suite_b_sigverify,oversized_legacy_2k_flood_8t,parse_first_p50_ns,42.56,version_first_p50_ns,2.07,version_first_mpps,467.42,speedup_x,24.09
+suite_b_sigverify,oversized_v0_8k_flood_1t,parse_first_p50_ns,589.02,version_first_p50_ns,8.43,version_first_mpps,114.28,speedup_x,70.23
+suite_b_sigverify,oversized_v0_8k_flood_8t,parse_first_p50_ns,75.11,version_first_p50_ns,2.43,version_first_mpps,411.78,speedup_x,31.94
+suite_b_sigverify,oversized_v1_4097_pre0742_1t,parse_first_p50_ns,508.26,version_first_p50_ns,4.45,version_first_mpps,221.56,speedup_x,119.98
+suite_b_sigverify,oversized_v1_4097_pre0742_8t,parse_first_p50_ns,70.38,version_first_p50_ns,2.10,version_first_mpps,469.72,speedup_x,33.57
+suite_b_sigverify,oversized_v1_8193_pre0784_1t,parse_first_p50_ns,514.83,version_first_p50_ns,4.94,version_first_mpps,199.41,speedup_x,102.17
+suite_b_sigverify,oversized_v1_8193_pre0784_8t,parse_first_p50_ns,85.91,version_first_p50_ns,2.55,version_first_mpps,378.00,speedup_x,32.57
+suite_b_sigverify,invalid_version_8k_flood_1t,parse_first_p50_ns,4.99,version_first_p50_ns,5.04,version_first_mpps,188.77,speedup_x,0.96
+suite_b_sigverify,invalid_version_8k_flood_8t,parse_first_p50_ns,2.18,version_first_p50_ns,2.12,version_first_mpps,462.10,speedup_x,1.04
+suite_c_scheme,Ed25519,verify_1t_us,36.69,verify_1t_sigs_s,27257.11,verify_8t_us,4.69,verify_8t_sigs_s,213019.93
+suite_c_scheme,Falcon-512,verify_1t_us,40.76,verify_1t_sigs_s,24531.15,verify_8t_us,5.49,verify_8t_sigs_s,182298.15
+suite_c_scheme,ML-DSA-44 (1-sig),verify_1t_us,100.58,verify_1t_sigs_s,9942.35,verify_8t_us,10.66,verify_8t_sigs_s,93805.43
+suite_c_scheme,SLH-DSA-SHAKE-128s,verify_1t_us,1602.54,verify_1t_sigs_s,624.01,verify_8t_us,206.79,verify_8t_sigs_s,4835.87
+suite_c_mix,8KiB (SIMD-0742)_pq0pct,verify_8t_tps,197483.06,effective_tps,197483.06,shred_util_pct,31.29,turbine_mbps,789.93
+suite_c_mix,8KiB (SIMD-0742)_pq10pct,verify_8t_tps,159390.30,effective_tps,159390.30,shred_util_pct,60.46,turbine_mbps,1526.39
+suite_c_mix,8KiB (SIMD-0742)_pq25pct,verify_8t_tps,118703.97,effective_tps,118703.97,shred_util_pct,84.30,turbine_mbps,2128.00
+suite_c_mix,8KiB (SIMD-0742)_pq50pct,verify_8t_tps,99616.04,effective_tps,82280.42,shred_util_pct,121.07,turbine_mbps,2524.45
+suite_c_mix,8KiB (SIMD-0742)_pq100pct,verify_8t_tps,51853.64,effective_tps,44966.99,shred_util_pct,115.31,turbine_mbps,2524.45
+suite_c_mix,12KiB (SIMD-0784)_pq10pct,verify_8t_tps,86140.89,effective_tps,86140.89,shred_util_pct,39.82,turbine_mbps,1005.19
+suite_c_mix,12KiB (SIMD-0784)_pq25pct,verify_8t_tps,64000.35,effective_tps,64000.35,shred_util_pct,59.99,turbine_mbps,1514.37
+suite_c_mix,12KiB (SIMD-0784)_pq50pct,verify_8t_tps,45251.30,effective_tps,45251.30,shred_util_pct,75.84,turbine_mbps,1914.56
+suite_c_mix,12KiB (SIMD-0784)_pq100pct,verify_8t_tps,28023.46,effective_tps,28023.46,shred_util_pct,87.69,turbine_mbps,2213.77
+suite_d_firedancer,1232 B (Legacy V0),total_workspace_mb,383.10,verify_dedup_3x_mb,6.68,dedup_resolv_rand_1t_ns,17.06,dedup_resolv_8t_mslots_s,382.71
+suite_d_firedancer,4096 B (Current FD),total_workspace_mb,1043.08,verify_dedup_3x_mb,15.53,dedup_resolv_rand_1t_ns,21.49,dedup_resolv_8t_mslots_s,213.51
+suite_d_firedancer,8192 B (SIMD-0742),total_workspace_mb,1995.13,verify_dedup_3x_mb,28.11,dedup_resolv_rand_1t_ns,30.01,dedup_resolv_8t_mslots_s,70.23
+suite_d_firedancer,12288 B (SIMD-0784),total_workspace_mb,2947.19,verify_dedup_3x_mb,40.70,dedup_resolv_rand_1t_ns,32.37,dedup_resolv_8t_mslots_s,144.90
